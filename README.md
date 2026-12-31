@@ -51,6 +51,11 @@ I enjoy understanding how systems work, identifying security weaknesses, and exp
 ![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-475569?style=for-the-badge)
 ![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-9F1239?style=for-the-badge)
 ![Secure Coding](https://img.shields.io/badge/Secure_Coding-166534?style=for-the-badge)
+
+<div align="center">
+  <img src="./cybersecurity-platforms.svg" alt="Cybersecurity Platforms" width="100%" />
+</div>
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=adarsh25k&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=adarsh25k&theme=dark&hide_border=false)<br/>
