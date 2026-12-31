@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="578" viewBox="0 0 840 578" role="img" aria-labelledby="title desc">
+<title id="title">Cybersecurity Platforms — Adarsh</title>
+<desc id="desc">Four cybersecurity platform cards. Dashes indicate that metrics have not yet been entered or connected.</desc>
+<rect x="0.5" y="0.5" width="839" height="577" rx="16" fill="#0b1019" stroke="#263242"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="20" y="35" fill="#e2e8f0" font-size="24" font-weight="700">Cybersecurity Platforms</text>
+  <text x="820" y="34" font-size="13" fill="#91a5bc" text-anchor="end">@adarsh25k</text>
+<!-- TryHackMe: edit the two text values below, and the username if needed. -->
+  <g id="tryhackme">
+    <rect x="18" y="64" width="804" height="112" rx="9" fill="#0c111b" stroke="#303b4a"/>
+    <g transform="translate(32 76) scale(.78)" fill="none" stroke="#f05055" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M3 16h21a5 5 0 0 0-1-10 8 8 0 0 0-15-1 6 6 0 0 0-5 11 M8 22h12"/></g>
+    <text x="60" y="94" font-weight="700" font-size="19" fill="#f05055">TryHackMe</text>
+    <text id="tryhackme-username" x="800" y="93" font-size="12" text-anchor="end" fill="#9aa9bb">@adarsh25k</text>
+    <text id="tryhackme-metric-1" x="32" y="130" font-weight="700" font-size="25" fill="#f05055">—</text>
+    <text id="tryhackme-metric-2" x="432" y="130" font-weight="700" font-size="25" fill="#f05055">—</text>
+    <text x="32" y="157" font-size="15" fill="#c6d1df">Rank</text>
+    <text x="432" y="157" font-size="15" fill="#c6d1df">Rooms</text>
+  </g>
+<!-- Hack The Box: edit the two text values below, and the username if needed. -->
+  <g id="hackthebox">
+    <rect x="18" y="188" width="804" height="112" rx="9" fill="#0c111b" stroke="#303b4a"/>
+    <g transform="translate(32 200) scale(.78)" fill="none" stroke="#a0ee00" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M13 1 24 7v13l-11 6L2 20V7Z M2 7l11 7 11-7 M13 14v12"/></g>
+    <text x="60" y="218" font-weight="700" font-size="19" fill="#a0ee00">Hack The Box</text>
+    <text id="hackthebox-username" x="800" y="217" font-size="12" text-anchor="end" fill="#9aa9bb">@adarsh25k</text>
+    <text id="hackthebox-metric-1" x="32" y="254" font-weight="700" font-size="25" fill="#a0ee00">—</text>
+    <text id="hackthebox-metric-2" x="432" y="254" font-weight="700" font-size="25" fill="#a0ee00">—</text>
+    <text x="32" y="281" font-size="15" fill="#c6d1df">Rank</text>
+    <text x="432" y="281" font-size="15" fill="#c6d1df">Machines</text>
+  </g>
+<!-- PortSwigger: edit the two text values below, and the username if needed. -->
+  <g id="portswigger">
+    <rect x="18" y="312" width="804" height="112" rx="9" fill="#0c111b" stroke="#303b4a"/>
+    <g transform="translate(32 324) scale(.78)" fill="none" stroke="#ff8738" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M14 1 4 15h9l-2 11 12-15h-9z"/></g>
+    <text x="60" y="342" font-weight="700" font-size="19" fill="#ff8738">PortSwigger</text>
+    <text id="portswigger-username" x="800" y="341" font-size="12" text-anchor="end" fill="#9aa9bb">Profile pending</text>
+    <text id="portswigger-metric-1" x="32" y="378" font-weight="700" font-size="25" fill="#ff8738">—</text>
+    <text id="portswigger-metric-2" x="432" y="378" font-weight="700" font-size="25" fill="#ff8738">—</text>
+    <text x="32" y="405" font-size="15" fill="#c6d1df">Labs</text>
+    <text x="432" y="405" font-size="15" fill="#c6d1df">Progress</text>
+  </g>
+<!-- picoCTF: edit the two text values below, and the username if needed. -->
+  <g id="picoctf">
+    <rect x="18" y="436" width="804" height="112" rx="9" fill="#0c111b" stroke="#303b4a"/>
+    <g transform="translate(32 448) scale(.78)" fill="none" stroke="#47c7f5" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M13 1 24 6v9c0 6-5 11-11 13C7 26 2 21 2 15V6z M9 13l3 3 6-7"/></g>
+    <text x="60" y="466" font-weight="700" font-size="19" fill="#47c7f5">picoCTF</text>
+    <text id="picoctf-username" x="800" y="465" font-size="12" text-anchor="end" fill="#9aa9bb">Profile pending</text>
+    <text id="picoctf-metric-1" x="32" y="502" font-weight="700" font-size="25" fill="#47c7f5">—</text>
+    <text id="picoctf-metric-2" x="432" y="502" font-weight="700" font-size="25" fill="#47c7f5">—</text>
+    <text x="32" y="529" font-size="15" fill="#c6d1df">Challenges</text>
+    <text x="432" y="529" font-size="15" fill="#c6d1df">Score</text>
+  </g>
+
+  <text x="20" y="565" fill="#a6b4c5" font-size="13">— = verified metric not yet added</text>
+</g>
+</svg>
