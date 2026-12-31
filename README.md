@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Imran Alam
+# 💫 Hi 👋, I'm Adarsh
 **Cybersecurity Student | Exploring Offensive & Defensive Security | Security Engineering**
 
 - 🔭 I'm currently working on Building my cybersecurity portfolio and practical security lab skills.
