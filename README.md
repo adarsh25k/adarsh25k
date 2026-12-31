@@ -43,7 +43,7 @@ I enjoy understanding how systems work, identifying security weaknesses, and exp
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FF9800?style=for-the-badge&logo=firebase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Web Application Security](https://img.shields.io/badge/Web_Application_Security-164E63?style=for-the-badge)
 ![API Security](https://img.shields.io/badge/API_Security-1D4ED8?style=for-the-badge)
@@ -52,22 +52,30 @@ I enjoy understanding how systems work, identifying security weaknesses, and exp
 ![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-9F1239?style=for-the-badge)
 ![Secure Coding](https://img.shields.io/badge/Secure_Coding-166534?style=for-the-badge)
 
+## 🛡️ Cybersecurity Platforms
 <div align="center">
   <img src="./cybersecurity-platforms.svg" alt="Cybersecurity Platforms" width="100%" />
 </div>
+
+## 🏆 Certifications & Achievements
+
+<div align="center">
+  <img src="./certifications-achievements.svg" alt="Certifications and Achievements" width="100%" />
+</div>
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=adarsh25k&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=adarsh25k&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=adarsh25k&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=adarsh25k&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## ⚡ Cyber Operations Center
+
 <div align="center">
-  <img src="./cyber-operations.svg" alt="Cyber Operations Center" width="100%" />
+  <img src="./sentinel.svg" alt="Project Sentinel" width="100%" />
 </div>
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=adarsh25k&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=adarsh25k&limit=5&theme=dark&combine_all_yearly_contributions=true)
