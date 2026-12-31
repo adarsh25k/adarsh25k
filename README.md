@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Adarsh Cybersecurity Banner" width="100%" />
+  <img src=".//Adarsh cybersecurity student banner.png" alt="Adarsh Cybersecurity Banner" width="100%" />
 </p>
 
 # 💫 Hi 👋, I'm Adarsh
