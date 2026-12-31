@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="402" viewBox="0 0 840 402" role="img" aria-labelledby="title desc">
+<title id="title">Adarsh — Certifications and Achievements</title>
+<desc id="desc">Six achievement categories. Dashes indicate verified achievements have not yet been added.</desc>
+<rect x=".5" y=".5" width="839" height="401" rx="15" fill="#0b1019" stroke="#263242"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="35" font-size="23" font-weight="700" fill="#e2e8f0">Certifications &amp; Achievements</text>
+<text x="820" y="34" font-size="12" fill="#91a5bc" text-anchor="end">@adarsh25k</text>
+<!-- Change the metric below only when an achievement is verified. -->
+ <g id="professional">
+ <rect x="18" y="63" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="31" y="77" width="40" height="40" rx="9" fill="#67cfef" opacity=".10"/>
+ <g fill="none" stroke="#67cfef" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(40 84) scale(.79)"><path d="M13 2a8 8 0 1 0 0 16a8 8 0 0 0 0-16 M8 17l-2 9 7-4 7 4-2-9"/></g>
+ <text x="83" y="93" font-size="17" font-weight="700" fill="#67cfef">Professional Certifications</text>
+ <text x="83" y="115" font-size="12.5" fill="#a4b4c7">Exam-based credentials</text>
+ <text id="professional-count" x="83" y="138" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g><!-- Change the metric below only when an achievement is verified. -->
+ <g id="courses">
+ <rect x="426" y="63" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="439" y="77" width="40" height="40" rx="9" fill="#a78bfa" opacity=".10"/>
+ <g fill="none" stroke="#a78bfa" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(448 84) scale(.79)"><path d="M4 2h18v23H4z M8 8h10 M8 13h10 M8 18h7"/></g>
+ <text x="491" y="93" font-size="17" font-weight="700" fill="#a78bfa">Course Certificates</text>
+ <text x="491" y="115" font-size="12.5" fill="#a4b4c7">Completed training</text>
+ <text id="courses-count" x="491" y="138" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g><!-- Change the metric below only when an achievement is verified. -->
+ <g id="paths">
+ <rect x="18" y="168" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="31" y="182" width="40" height="40" rx="9" fill="#4ade80" opacity=".10"/>
+ <g fill="none" stroke="#4ade80" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(40 189) scale(.79)"><path d="M4 23h6V17h6v-6h6V4 M17 4h5v5"/></g>
+ <text x="83" y="198" font-size="17" font-weight="700" fill="#4ade80">Learning Paths</text>
+ <text x="83" y="220" font-size="12.5" fill="#a4b4c7">Completed practical paths</text>
+ <text id="paths-count" x="83" y="243" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g><!-- Change the metric below only when an achievement is verified. -->
+ <g id="ctf">
+ <rect x="426" y="168" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="439" y="182" width="40" height="40" rx="9" fill="#facc15" opacity=".10"/>
+ <g fill="none" stroke="#facc15" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(448 189) scale(.79)"><path d="M5 26V3 M5 4q8-5 17 0v13q-9-5-17 0"/></g>
+ <text x="491" y="198" font-size="17" font-weight="700" fill="#facc15">CTF Achievements</text>
+ <text x="491" y="220" font-size="12.5" fill="#a4b4c7">Verified competition results</text>
+ <text id="ctf-count" x="491" y="243" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g><!-- Change the metric below only when an achievement is verified. -->
+ <g id="disclosure">
+ <rect x="18" y="273" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="31" y="287" width="40" height="40" rx="9" fill="#fb7185" opacity=".10"/>
+ <g fill="none" stroke="#fb7185" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(40 294) scale(.79)"><path d="M13 2l10 4v9q0 7-10 11Q3 22 3 15V6z M8 13l4 4 7-8"/></g>
+ <text x="83" y="303" font-size="17" font-weight="700" fill="#fb7185">Vulnerability Disclosure</text>
+ <text x="83" y="325" font-size="12.5" fill="#a4b4c7">Valid and permitted reports</text>
+ <text id="disclosure-count" x="83" y="348" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g><!-- Change the metric below only when an achievement is verified. -->
+ <g id="opensource">
+ <rect x="426" y="273" width="396" height="93" rx="9" fill="#0d141f" stroke="#2b394a"/>
+ <rect x="439" y="287" width="40" height="40" rx="9" fill="#38bdf8" opacity=".10"/>
+ <g fill="none" stroke="#38bdf8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="translate(448 294) scale(.79)"><path d="M5 4v18 M5 11h9a6 6 0 0 0 6-6 M2 4a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M2 22a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M17 4a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></g>
+ <text x="491" y="303" font-size="17" font-weight="700" fill="#38bdf8">Open-Source Contributions</text>
+ <text x="491" y="325" font-size="12.5" fill="#a4b4c7">Accepted security contributions</text>
+ <text id="opensource-count" x="491" y="348" font-size="17" font-weight="700" fill="#dbe5f1">—</text>
+ </g>
+<text x="20" y="388" font-size="12" fill="#9aa9b9">— = Verified achievement not yet added</text>
+</g></svg>
