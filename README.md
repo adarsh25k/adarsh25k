@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Adarsh Cybersecurity Banner" width="100%" />
+</p>
+
 # 💫 Hi 👋, I'm Adarsh
 **Cybersecurity Student | Exploring Offensive & Defensive Security | Security Engineering**
 
