@@ -4,14 +4,17 @@
 
 # 💫 Hi 👋, I'm Adarsh
 **Cybersecurity Student | Exploring Offensive & Defensive Security | Security Engineering**
+- I'm Adarsh, a cybersecurity enthusiast with a strong interest in offensive and defensive security, vulnerability research, and security engineering.
+I enjoy understanding how systems work, identifying security weaknesses, and exploring ways to make digital systems more secure.
 
-- 🔭 I'm currently working on Building my cybersecurity portfolio and practical security lab skills.
-- 🌱 I'm currently learning Ethical Hacking, Network Security, Linux, Python, Digital Forensics and Vulnerability Research
-- 👯 I'm looking to collaborate on Open-source cybersecurity tools, security automation and CTF challenges.
-- 🤝 I'm looking for help with Advanced cybersecurity concepts, security research and real-world defensive security practices.
-- 💬 Ask me about Cybersecurity fundamentals, Python, Linux and my learning journey.
+- 🔐 Exploring Offensive & Defensive Security
+- 🔍 Interested in Vulnerability Research & Penetration Testing
+- 🛡️ Focused on Web Application & Network Security
+- 🛠️ Exploring Security Tool Development & Automation
+- 🧪 Learning through Ethical Hacking and Practical Security Labs
+- 🤝 Open to Open-Source Collaboration & Security Research
 - 📫 How to reach me https://www.linkedin.com/in/adarsh25k
-- ⚡ Fun fact I enjoy understanding how systems work, finding their weaknesses, and exploring ways to make them more secure.
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adarsh25.k) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adarsh25k) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/adarsh25k) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/adarsh25k_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:uplofi51@gmail.com) 
